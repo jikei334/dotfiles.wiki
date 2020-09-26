@@ -1,1 +1,1 @@
-Welcome to the dotfiles wiki!
+よくわからなかったところの対処療法以上のことを書く
